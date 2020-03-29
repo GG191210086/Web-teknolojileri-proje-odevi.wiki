@@ -1,0 +1,4 @@
+Welcome to the Web-teknolojileri-proje-odevi wiki!
+Web Teknolojileri projem de kendimi tanıtan ve sevdiğim bir  şehir olan rizeyi anlatan bir sayfa oluşturacağım.
+Projem ilk olarak login sayfası ile başlayacak.Bu sayfada gerekli mail ve şifreyle giriş yapılabilecek. Giriş yapıldığında ilk  olarak hakkında sayfası  karşılayacak. Bu sayfada kendimi tanıttığım hobilerim ve yaptığım sporlar,etkinliklerimi anlattığım resimlerle desteklenmiş bir sayfa olucak.
+Eğitim bilgilerini içeren CV niteliğinde table , div’lerin kullanıldığı özgeçmiş sayfası olucak.Hakkında sayfasında bulunacak linkle şehrim şeklinde bir sayfa olucak. Sayfamızda şehrin nufusu gezilecek yerler anlatılacak ve 4 resimle slider oluşturulacak. Hakkında sayfasında mirasımız adlı bir sayfa linki olacak ve bu linkte şehre ait kültürel miraslar html elemanlar kullanılarak anlatılacak.
